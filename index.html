@@ -4,21 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sagenge Financial Wealth Academy - Elimu ya Biashara, Usimamizi wa Fedha na Uwekezaji.">
-  <title>Sagenge Financial Wealth Academy</title>
-  <style>
-    :root {
-      --navy-dark: #0a1324;
-      --navy-main: #101d35;
-      --navy-light: #1b365d;
-      --gold-main: #d6ad55;
-      --gold-light: #f0c76b;
-      --gold-dark: #b17e1d;
-      --bg-light: #f4f6f9;
-      --text-dark: #17243a;
-      --text-muted: #4a5568;
-    }
+  <meta name="description" content="SAGENGE FINANCIAL WEALTH ACADEMY - Jifunze elimu ya fedha, akiba, biashara na uwekezaji.">
+  <title>SAGENGE FINANCIAL WEALTH ACADEMY</title>
 
+  <style>
     * {
       margin: 0;
       padding: 0;
@@ -27,400 +16,446 @@
     }
 
     body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: var(--bg-light);
-      color: var(--text-dark);
-      line-height: 1.7;
+      font-family: Arial, sans-serif;
+      background: #f5f7fb;
+      color: #202b3c;
+      line-height: 1.6;
     }
 
-    /* Sehemu ya Juu (Header) */
     header {
-      background: rgba(16, 29, 53, 0.98);
-      padding: 16px 6%;
+      background: #071b3a;
+      color: white;
+      padding: 18px 7%;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      border-bottom: 2px solid var(--gold-main);
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      gap: 12px;
     }
 
-    .logo {
-      color: var(--gold-light);
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: 1px;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 14px;
+    header h2 {
+      color: #e8b94e;
+      font-size: 21px;
     }
 
     nav a {
-      color: #ffffff;
+      color: white;
       text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.5px;
-      transition: color 0.3s ease;
+      margin: 0 8px;
+      font-weight: bold;
+      font-size: 14px;
     }
 
     nav a:hover {
-      color: var(--gold-light);
+      color: #e8b94e;
     }
 
-    .cart-btn {
-      background: var(--gold-main);
-      color: var(--navy-dark);
-      border: none;
-      padding: 8px 14px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 13px;
-      cursor: pointer;
-      transition: transform 0.2s, background 0.3s;
-    }
-
-    .cart-btn:hover {
-      background: var(--gold-light);
-      transform: translateY(-2px);
-    }
-
-    /* Sehemu ya Ufunguzi (Hero) */
     .hero {
-      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-main) 50%, var(--navy-light) 100%);
+      background: linear-gradient(120deg, #071b3a, #174477);
       color: white;
+      padding: 85px 8%;
       text-align: center;
-      padding: 110px 20px;
-      border-bottom: 4px solid var(--gold-main);
     }
 
     .hero h1 {
-      font-size: clamp(30px, 5vw, 52px);
-      color: var(--gold-light);
-      margin-bottom: 20px;
-      letter-spacing: 1px;
+      font-size: 38px;
+      color: #f2c45d;
+      margin-bottom: 15px;
     }
 
     .hero p {
+      font-size: 18px;
       max-width: 750px;
       margin: auto;
-      font-size: 18px;
-      color: #e2e8f0;
     }
 
     .btn {
       display: inline-block;
-      background: linear-gradient(135deg, var(--gold-main), var(--gold-light));
-      color: var(--navy-dark);
-      padding: 13px 26px;
+      background: #e8b94e;
+      color: #071b3a;
+      padding: 13px 24px;
+      margin-top: 22px;
       border-radius: 6px;
       text-decoration: none;
-      font-weight: 700;
-      margin-top: 24px;
+      font-weight: bold;
       border: none;
       cursor: pointer;
-      font-size: 15px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(214, 173, 85, 0.35);
-    }
-
-    .btn-outline {
-      background: transparent;
-      border: 2px solid var(--gold-main);
-      color: var(--navy-main);
-    }
-
-    .btn-outline:hover {
-      background: var(--navy-main);
-      color: var(--gold-light);
-    }
-
-    /* Sehemu Mbalimbali na Kadi */
     section {
-      padding: 75px 8%;
+      padding: 55px 8%;
     }
 
-    h2 {
+    .section-title {
       text-align: center;
-      color: var(--navy-main);
-      font-size: 32px;
-      margin-bottom: 14px;
+      color: #071b3a;
+      font-size: 29px;
+      margin-bottom: 25px;
     }
 
-    .section-divider {
-      width: 60px;
-      height: 4px;
-      background: var(--gold-main);
-      margin: 0 auto 35px auto;
-      border-radius: 2px;
-    }
-
-    .intro {
+    .about {
       text-align: center;
-      max-width: 820px;
+      max-width: 850px;
       margin: auto;
-      color: var(--text-muted);
-      font-size: 17px;
     }
 
-    .intro p + p {
-      margin-top: 15px;
-    }
-
-    .grid {
+    .books {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 26px;
-      margin-top: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
     }
 
-    .card {
+    .book {
       background: white;
-      padding: 32px 26px;
-      border-radius: 12px;
-      box-shadow: 0 6px 24px rgba(16, 29, 53, 0.06);
-      border-top: 4px solid var(--gold-main);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 10px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+      border-bottom: 4px solid #e8b94e;
+    }
+
+    .book-cover {
+      background: #071b3a;
+      color: #f2c45d;
+      height: 170px;
       display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 12px 30px rgba(16, 29, 53, 0.12);
-    }
-
-    .card h3 {
-      color: var(--navy-main);
-      margin-bottom: 12px;
+      justify-content: center;
+      align-items: center;
+      padding: 15px;
+      border-radius: 7px;
       font-size: 20px;
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 15px;
+      font-weight: bold;
+      margin-bottom: 18px;
     }
 
     .price {
-      color: var(--gold-dark);
-      font-weight: 800;
+      color: #087a42;
       font-size: 20px;
-      margin-top: 18px;
+      font-weight: bold;
+      margin-top: 10px;
     }
 
-    .book-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 16px;
+    .book button {
+      background: #071b3a;
+      color: white;
+      padding: 11px 18px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 14px;
+      cursor: pointer;
     }
 
-    .book-actions .btn {
-      margin-top: 0;
-      padding: 10px 16px;
-      font-size: 14px;
-      flex: 1;
-      text-align: center;
+    .book button:hover {
+      background: #174477;
     }
 
-    /* Sehemu ya Maono */
-    .dark {
-      background: linear-gradient(135deg, var(--navy-dark), var(--navy-main));
+    .payment {
+      background: #eaf0f8;
+      border-radius: 10px;
+      padding: 25px;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .payment p {
+      margin: 12px 0;
+      font-size: 17px;
+    }
+
+    .contact {
+      background: #071b3a;
       color: white;
       text-align: center;
     }
 
-    .dark h2 {
-      color: var(--gold-light);
+    .contact h2 {
+      color: #f2c45d;
     }
 
-    .dark p {
-      max-width: 700px;
-      margin: auto;
-      font-size: 18px;
-      color: #e2e8f0;
-    }
-
-    /* Mawasiliano */
-    .contact-box {
-      background: white;
-      max-width: 650px;
-      margin: auto;
-      padding: 40px 30px;
-      border-radius: 12px;
-      box-shadow: 0 6px 24px rgba(16, 29, 53, 0.08);
-      border: 1px solid #e2e8f0;
-      text-align: center;
-    }
-
-    .whatsapp-number {
-      font-size: 20px;
-      color: var(--navy-main);
-      margin: 15px 0;
-      font-weight: 700;
-    }
-
-    /* Dirisha la Kikapu (Modal) */
-    .modal-overlay {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(10, 19, 36, 0.75);
-      z-index: 2000;
-      justify-content: center;
-      align-items: center;
-      padding: 20px;
-    }
-
-    .modal {
-      background: white;
-      width: 100%;
-      max-width: 460px;
-      border-radius: 12px;
-      padding: 28px;
-      border-top: 5px solid var(--gold-main);
-      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
-    }
-
-    .modal-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 18px;
-      border-bottom: 1px solid #eee;
-      padding-bottom: 10px;
-    }
-
-    .close-btn {
-      background: none;
-      border: none;
-      font-size: 24px;
-      cursor: pointer;
-      color: var(--text-muted);
-    }
-
-    .cart-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 10px 0;
-      border-bottom: 1px solid #f0f0f0;
-      font-size: 15px;
-    }
-
-    .remove-btn {
-      color: #c53030;
-      background: none;
-      border: none;
-      cursor: pointer;
-      font-size: 13px;
-      margin-left: 10px;
-    }
-
-    .cart-total {
-      font-size: 18px;
-      font-weight: 800;
-      color: var(--navy-main);
-      margin-top: 16px;
-      text-align: right;
+    .whatsapp {
+      display: inline-block;
+      background: #168b50;
+      color: white;
+      padding: 13px 24px;
+      margin-top: 18px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
     }
 
     footer {
-      background: var(--navy-dark);
-      color: #cbd5e1;
+      background: #041126;
+      color: white;
       text-align: center;
-      padding: 35px 20px;
-      border-top: 2px solid var(--gold-main);
+      padding: 20px;
       font-size: 14px;
     }
 
-    footer p + p {
-      margin-top: 6px;
+    #cart {
+      background: white;
+      max-width: 750px;
+      margin: 25px auto;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.08);
     }
 
-    @media (max-width: 768px) {
+    #cart ul {
+      padding-left: 22px;
+    }
+
+    #cart button {
+      padding: 10px 16px;
+      margin-top: 12px;
+      border: none;
+      border-radius: 5px;
+      background: #071b3a;
+      color: white;
+      cursor: pointer;
+    }
+
+    @media(max-width: 600px) {
       header {
         justify-content: center;
         text-align: center;
-        gap: 12px;
       }
-      nav {
-        justify-content: center;
+
+      nav a {
+        display: inline-block;
+        margin: 5px;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      section {
+        padding: 40px 6%;
       }
     }
   </style>
 </head>
+
 <body>
 
-  <header>
-    <div class="logo">SAGENGE FINANCIAL WEALTH ACADEMY</div>
-    <nav>
-      <a href="#home">NYUMBANI</a>
-      <a href="#books">VITABU VYETU</a>
-      <a href="#business-education">ELIMU YA BIASHARA</a>
-      <a href="#financial-education">ELIMU YA FEDHA</a>
-      <a href="#investment">UWEKEZAJI</a>
-      <a href="#contact">WASILIANA NASI</a>
-      <button class="cart-btn" onclick="openCart()">Kikapu (<span id="cart-count">0</span>)</button>
-    </nav>
-  </header>
+<header>
+  <h2>SAGENGE FINANCIAL WEALTH ACADEMY</h2>
+  <nav>
+    <a href="#home">Mwanzo</a>
+    <a href="#about">Kuhusu Sisi</a>
+    <a href="#books">Vitabu</a>
+    <a href="#payment">Malipo</a>
+    <a href="#contact">Mawasiliano</a>
+  </nav>
+</header>
 
-  <div class="hero" id="home">
-    <h1>JENGA MAARIFA. JENGA UTAJIRI.</h1>
-    <p>Tunawawezesha watu kupitia elimu ya fedha, ujasiriamali, maarifa ya uwekezaji na ujenzi wa utajiri endelevu.</p>
-    <a class="btn" href="#books">Gundua Vitabu Vyetu</a>
+<div class="hero" id="home">
+  <h1>JENGA UTAJIRI KWA ELIMU YA FEDHA</h1>
+  <p>
+    Karibu SAGENGE FINANCIAL WEALTH ACADEMY.
+    Jifunze namna ya kusimamia fedha, kuweka akiba,
+    kuanzisha biashara na kujenga maisha yenye uhuru wa kifedha.
+  </p>
+  <a href="#books" class="btn">ANGALIA VITABU VYETU</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">KUHUSU SISI</h2>
+  <div class="about">
+    <p>
+      SAGENGE FINANCIAL WEALTH ACADEMY ni jukwaa la elimu
+      ya fedha linalolenga kuwasaidia watu kujenga uelewa
+      wa matumizi bora ya fedha, kuweka akiba, kufanya
+      maamuzi ya uwekezaji na kuendeleza shughuli za biashara.
+    </p>
+    <p>
+      Tunaamini kuwa elimu ya fedha ni msingi muhimu
+      katika safari ya kujenga ustawi wa kiuchumi.
+    </p>
   </div>
+</section>
 
-  <section id="about">
-    <h2>Kuhusu Taasisi Yetu</h2>
-    <div class="section-divider"></div>
-    <div class="intro">
-      <p>Karibu Sagenge Financial Wealth Academy, jukwaa la kidijitali la kujifunza lililojikita katika elimu ya fedha, ujasiriamali, ukuzaji wa biashara na maarifa ya uwekezaji.</p>
-      <p>Dhamira yetu ni kuwawezesha watu binafsi kwa kuwapa maarifa ya vitendo ili wafanye maamuzi sahihi ya kifedha na kujenga maisha bora ya baadaye.</p>
+<section id="books">
+  <h2 class="section-title">VITABU VYETU</h2>
+  <p style="text-align:center;margin-bottom:25px;">
+    Chagua kitabu unachotaka. Bei ni TZS 20,000 kwa kila kitabu.
+  </p>
+
+  <div class="books">
+
+    <div class="book">
+      <div class="book-cover">MISINGI YA ELIMU YA FEDHA</div>
+      <h3>Misingi ya Elimu ya Fedha</h3>
+      <p>Jifunze misingi ya kusimamia fedha zako.</p>
+      <div class="price">TZS 20,000</div>
+      <button onclick="addBook('Misingi ya Elimu ya Fedha')">
+        Agiza Kitabu
+      </button>
     </div>
-  </section>
 
-  <section id="courses">
-    <h2>Maeneo Yetu ya Mafunzo</h2>
-    <div class="section-divider"></div>
-    <div class="grid">
-      <div class="card" id="financial-education">
-        <div>
-          <h3>Elimu ya Fedha</h3>
-          <p>Jifunze kupanga bajeti, kuweka akiba, usimamizi wa fedha na nidhamu ya matumizi.</p>
-        </div>
-      </div>
-      <div class="card" id="business-education">
-        <div>
-          <h3>Elimu ya Biashara</h3>
-          <p>Gundua namna ya kuanzisha, kusimamia na kukuza biashara yenye faida.</p>
-        </div>
-      </div>
-      <div class="card" id="investment">
-        <div>
-          <h3>Uwekezaji</h3>
-          <p>Elewa misingi ya uwekezaji, udhibiti wa vihatarishi (risk) na kukuza mitaji.</p>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <h3>Utajiri Binafsi</h3>
-          <p>Jenga tabia bora za kifedha kwa ajili ya ukuaji wa kiuchumi wa muda mrefu.</p>
-        </div>
-      </div>
+    <div class="book">
+      <div class="book-cover">SIRI ZA KUWEKA AKIBA</div>
+      <h3>Siri za Kuweka Akiba</h3>
+      <p>Jifunze mbinu za kuweka akiba na kujenga nidhamu ya fedha.</p>
+      <div class="price">TZS 20,000</div>
+      <button onclick="addBook('Siri za Kuweka Akiba')">
+        Agiza Kitabu
+      </button>
     </div>
-  </section>
 
-  <section id="books">
+    <div class="book">
+      <div class="book-cover">KUANZISHA BIASHARA</div>
+      <h3>Mwongozo wa Kuanzisha Biashara</h3>
+      <p>Jifunze misingi ya kuanzisha na kuendesha biashara.</p>
+      <div class="price">TZS 20,000</div>
+      <button onclick="addBook('Mwongozo wa Kuanzisha Biashara')">
+        Agiza Kitabu
+      </button>
+    </div>
+
+    <div class="book">
+      <div class="book-cover">MISINGI YA UWEKEZAJI</div>
+      <h3>Misingi ya Uwekezaji</h3>
+      <p>Elewa misingi ya uwekezaji na usimamizi wa hatari.</p>
+      <div class="price">TZS 20,000</div>
+      <button onclick="addBook('Misingi ya Uwekezaji')">
+        Agiza Kitabu
+      </button>
+    </div>
+
+    <div class="book">
+      <div class="book-cover">SAFARI YA UTAJIRI</div>
+      <h3>Safari ya Kujenga Utajiri</h3>
+      <p>Jifunze misingi ya kupanga malengo ya kifedha.</p>
+      <div class="price">TZS 20,000</div>
+      <button onclick="addBook('Safari ya Kujenga Utajiri')">
+        Agiza Kitabu
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">KIKAPU CHAKO CHA MANUNUZI</h2>
+  <div id="cart">
+    <p>Hujachagua kitabu bado.</p>
+    <ul id="cart-items"></ul>
+    <h3 id="total">Jumla: TZS 0</h3>
+    <button onclick="checkout()">Endelea Kuagiza WhatsApp</button>
+    <button onclick="clearCart()">Ondoa Vitabu Vyote</button>
+  </div>
+</section>
+
+<section id="payment">
+  <h2 class="section-title">NJIA ZA MALIPO</h2>
+  <div class="payment">
+    <h3>1. M-Pesa</h3>
+    <p><strong>Namba:</strong> +255742896131</p>
+    <p><strong>Jina:</strong> Wilfred John Sagenge</p>
+
+    <hr>
+
+    <h3>2. CRDB BANK</h3>
+    <p><strong>Namba ya Akaunti:</strong> 0152637212300</p>
+    <p><strong>Jina la Akaunti:</strong> Wilfred John Sagenge</p>
+
+    <hr>
+
+    <p>
+      Baada ya kufanya malipo, tuma picha ya risiti
+      kupitia WhatsApp yetu ili kuthibitisha oda yako.
+    </p>
+
+    <a class="whatsapp"
+       href="https://wa.me/255742896131?text=Habari%2C%20nimefanya%20malipo%20ya%20kitabu.%20Naomba%20kuthibitishiwa."
+       target="_blank">
+       TUMA RISITI WHATSAPP
+    </a>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>WASILIANA NASI</h2>
+  <p>SAGENGE FINANCIAL WEALTH ACADEMY</p>
+  <p>WhatsApp: +255742896131</p>
+  <p>Jina: Wilfred John Sagenge</p>
+
+  <a class="whatsapp"
+     href="https://wa.me/255742896131"
+     target="_blank">
+     WASILIANA NASI WHATSAPP
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 SAGENGE FINANCIAL WEALTH ACADEMY.</p>
+  <p>Elimu ya Fedha kwa Maisha Bora.</p>
+</footer>
+
+<script>
+  const price = 20000;
+  let cart = [];
+
+  function addBook(name) {
+    cart.push(name);
+    updateCart();
+    alert(name + " kimeongezwa kwenye kikapu chako.");
+  }
+
+  function updateCart() {
+    const list = document.getElementById("cart-items");
+    const total = document.getElementById("total");
+
+    list.innerHTML = "";
+
+    cart.forEach((book, index) => {
+      const item = document.createElement("li");
+      item.textContent = book + " - TZS 20,000 ";
+
+      const remove = document.createElement("button");
+      remove.textContent = "Ondoa";
+      remove.onclick = function() {
+        cart.splice(index, 1);
+        updateCart();
+      };
+
+      item.appendChild(remove);
+      list.appendChild(item);
+    });
+
+    total.textContent =
+      "Jumla: TZS " + (cart.length * price).toLocaleString("en-US");
+
+    if (cart.length === 0) {
+      list.innerHTML = "<li>Hujachagua kitabu bado.</li>";
+    }
+  }
+
+  function clearCart() {
+    cart = [];
+    updateCart();
+  }
+
+  function checkout() {
+    if (cart.length === 0) {
+      alert("Tafadhali chagua kitabu kwanza.");
+      return;
+    }
+
+    const message =
+      "Habari SAGENGE FINANCIAL WEALTH ACADEMY.%0A" +
+      "Ningependa kuagiza vitabu vifuatavyo:%0A" +
+      cart.map((book, i) => (i + 1) + ". " + book).join("%0A") +
+      "%0AJumla: TZS " + (cart.length * price).toLocaleString("en-US") +
+      "%0A%0ANaomba maelekezo ya malipo. Asante.";
+
+    window.open(
+      "https://wa.me/255742896131?text=" + encodeURIComponent(message),
+      "_blank"
+    );
+  }
+</script>
+
+</body>
+</html>
